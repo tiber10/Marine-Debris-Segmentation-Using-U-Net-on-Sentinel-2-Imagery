@@ -40,7 +40,7 @@ A deep learning pipeline for pixel-level marine debris detection in Sentinel-2 m
 4. **Architecture**: Standard U-Net with 4 encoder/decoder stages, batch normalization, and skip connections (~31M parameters).
 5. **Loss Function**: Composite loss combining BCE + Dice + Focal (α=0.5, β=0.3, γ=0.2).
 6. **Training**: AdamW optimizer with two-phase cosine learning rate schedule (η₁=0.2, η₂=0.1, ρ=0.7), gradient clipping at 1.0, and early stopping with patience 15. Trained for 100 epochs.
-7. **Evaluation**: 30+ metrics including accuracy, precision, recall, F1, IoU, Dice, MCC, Cohen's Kappa, and ROC/PR curves.
+7. **Evaluation**: Evaluation metrics include accuracy, precision, recall, F1, IoU, Dice, MCC, Cohen's Kappa, and ROC/PR curves.
 
 ## Requirements
 
@@ -105,3 +105,4 @@ Key hyperparameters can be modified in [config.py](config.py):
 ## License
 
 MIT
+
