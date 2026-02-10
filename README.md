@@ -1,12 +1,5 @@
 # Marine Debris Segmentation Using U-Net on Sentinel-2 Imagery
 
-This repository contains the code accompanying the paper:
-
-> **[Paper Title]**
-> [Author Names], [Affiliation]
-> Published in *[Journal/Conference Name]*, [Year]
-> DOI: [DOI link]
-
 ## Overview
 
 A deep learning pipeline for pixel-level marine debris detection in Sentinel-2 multispectral satellite imagery. The approach uses a U-Net architecture trained on 128x128 patches derived from the MARIDA and MADOS datasets, performing binary segmentation to distinguish marine debris from non-debris regions.
@@ -103,20 +96,9 @@ Key hyperparameters can be modified in [config.py](config.py):
 | `WEIGHT_DECAY`  | 1.5e-4  | AdamW weight decay                 |
 | `WARMUP_EPOCHS` | 20      | Linear warmup duration             |
 
-## Citation
 
-If you use this code in your research, please cite:
-
-```bibtex
-@article{[citation_key],
-  title   = {[Paper Title]},
-  author  = {[Authors]},
-  journal = {[Journal]},
-  year    = {[Year]},
-  doi     = {[DOI]}
-}
-```
 
 ## License
 
-[Choose a license, e.g., MIT, Apache 2.0, GPL-3.0]
+[MIT]
+
