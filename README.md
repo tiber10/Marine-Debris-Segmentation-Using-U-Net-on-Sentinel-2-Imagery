@@ -36,7 +36,7 @@ A deep learning pipeline for pixel-level marine debris detection in Sentinel-2 m
 
 1. **Patch Extraction**: 16x16 patches are extracted from 256x256 Sentinel-2 scenes using a sliding window (stride 8), then upscaled to 128x128 via bicubic interpolation (spectral) and nearest-neighbor interpolation (labels).
 2. **Class Balancing**: Debris patches are ranked by debris-pixel count and the top candidates are selected; non-debris patches are randomly sampled at a 2:1 ratio.
-3. **Data Split**: 60% train / 20% validation / 20% test with stratified shuffling.
+3. **Data Split**: 70% train / 15% validation / 15% test with stratified shuffling.
 4. **Architecture**: Standard U-Net with 4 encoder/decoder stages, batch normalization, and skip connections (~31M parameters).
 5. **Training**: AdamW optimizer, weighted BCE loss, warmup (20 epochs) followed by cosine annealing, trained for 100 epochs.
 6. **Evaluation**: 30+ metrics including accuracy, precision, recall, F1, IoU, Dice, MCC, Cohen's Kappa, and ROC/PR curves.
@@ -101,4 +101,5 @@ Key hyperparameters can be modified in [config.py](config.py):
 ## License
 
 [MIT]
+
 
